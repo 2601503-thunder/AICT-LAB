@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,9 +11,8 @@
 
     <style>
         .highlight {
-            background-color: #fff3cd;
-            border-left: 5px solid #f0ad4e;
-            padding: 10px;
+            color: blue;
+            font-weight: bold;
         }
     </style>
 </head>
@@ -20,45 +20,44 @@
 <body>
 
     <header>
-
         <img src="images/university-logo.png"
              alt="University Logo"
              width="150">
 
         <h1>Welcome to AICT Lab</h1>
-
-        <h3>Student Name: M Umair</h3>
-
-        <h3>Roll Number: 2601503</h3>
+        <p>Student Name: M Umair</p>
+        <p>Roll Number: 2601503</p>
 
         <nav>
             <a href="index.html">Home</a>
             <a href="form.html">Registration Form</a>
+            <a href="login.html">Login</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
         </nav>
-
     </header>
 
-    <div class="container">
+    <main class="container">
 
         <h2>About This Lab</h2>
 
-        <p>This website is created by AICT Semester 1 students to practise HTML and CSS.</p>
-
         <p style="color: red; font-weight: bold;">
-            This line is styled using inline CSS.
+            Welcome to my AICT Semester 1 Lab Website.
         </p>
 
         <p class="highlight">
-            This box is styled using internal CSS.
+            This website is created using HTML and CSS.
         </p>
 
         <h2>Topics Covered</h2>
 
         <ul>
-            <li>HTML structure and tags</li>
-            <li>Links and navigation</li>
-            <li>Forms and form validation</li>
-            <li>Inline, internal and external CSS</li>
+            <li>HTML Introduction</li>
+            <li>HTML Headings and Paragraphs</li>
+            <li>HTML Links and Images</li>
+            <li>HTML Tables</li>
+            <li>HTML Forms</li>
+            <li>CSS Styling</li>
         </ul>
 
         <h2>My Favourite Subjects</h2>
@@ -71,49 +70,48 @@
             <li>Computer Science</li>
         </ol>
 
+        <a href="#schedule">Jump to Lab Schedule</a>
+
         <h2 id="schedule">Lab Schedule</h2>
 
         <table>
             <tr>
-                <th>Lab</th>
+                <th>Lab Number</th>
                 <th>Topic</th>
-                <th>Duration</th>
             </tr>
-
             <tr>
                 <td>Lab 1</td>
-                <td>HTML Home Page</td>
-                <td>2 hours</td>
+                <td>Introduction to HTML</td>
             </tr>
-
             <tr>
                 <td>Lab 2</td>
-                <td>Forms</td>
-                <td>2 hours</td>
+                <td>HTML Elements</td>
             </tr>
-
             <tr>
                 <td>Lab 3</td>
-                <td>Validation</td>
-                <td>2 hours</td>
+                <td>HTML Tables and Links</td>
             </tr>
-
             <tr>
                 <td>Lab 4</td>
-                <td>CSS Types</td>
-                <td>2 hours</td>
+                <td>HTML Forms</td>
             </tr>
         </table>
 
         <p>
-            Ready?
-            <a href="form.html">Go to the Registration Form</a>
+            Visit
+            <a href="https://www.google.com" target="_blank">Google</a>
         </p>
 
-    </div>
+        <p>
+            <a href="form.html">Go to Registration Form</a>
+        </p>
+
+    </main>
 
     <footer>
-        <p>2026 AICT Department | Semester 1 Lab</p>
+        <p style="color: orange; font-style: italic;">
+            2026 AICT Department | Semester 1 Lab
+        </p>
     </footer>
 
 </body>
